@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Complete — Astra AI</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Astra AI Logo">
+        <span>Astra AI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-wrap" style="text-align:center; max-width:600px;">
+      <div style="font-size:3rem; margin-bottom:10px; color:#34d399;">&#10004;</div>
+      <h1 style="text-align:center;">Return to Astra AI</h1>
+      <p>You're back from Cashfree checkout. Return to the <strong>Astra AI</strong> desktop app &mdash; if your payment succeeded, your <strong>Pro Lifetime</strong> plan unlocks automatically within a few seconds.</p>
+      <div class="meta" style="text-align:left; margin-top:22px;">
+        <p><strong>Reference ID:</strong> <code id="ref-id">Pending...</code></p>
+        <p><strong>Didn't unlock yet?</strong> Click <em>&ldquo;I've Paid &mdash; Check Status&rdquo;</em> inside the Astra AI upgrade window.</p>
+      </div>
+      <p style="margin-top:22px;">You can safely close this browser tab.</p>
+      <p style="margin-top:16px; font-size:0.88rem; color:#94a3b8;">Need help? Email <a href="mailto:tanishqreddyk@gmail.com">tanishqreddyk@gmail.com</a> with your Reference ID.</p>
+    </article>
+  </main>
+
+  <script>
+    const p = new URLSearchParams(window.location.search);
+    const id = p.get("link_id");
+    if (id) document.getElementById("ref-id").textContent = id;
+  </script>
+</body>
+</html>
