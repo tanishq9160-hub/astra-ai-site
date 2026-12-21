@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Astra AI</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Astra AI Logo">
+        <span>Astra AI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refunds</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc-wrap">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <p><strong>Product:</strong> Astra AI (Windows Desktop App &bull; Microsoft Store ID: 9N69F86BTX5X)</p>
+        <p><strong>Developer / Operator:</strong> Kolan Tanishq Reddy</p>
+        <p><strong>Support Email:</strong> <a href="mailto:tanishqreddyk@gmail.com">tanishqreddyk@gmail.com</a></p>
+        <p><strong>Last Updated:</strong> December 21, 2026</p>
+      </div>
+
+      <h2>1. Privacy-First Local AI Architecture</h2>
+      <p>Astra AI is designed so your AI prompts, conversations, attached documents, and images are processed 100% locally on your Windows PC using embedded inference engines (CPU, CUDA, Vulkan, OpenVINO, Ryzen AI, and Hexagon NPU). We do not upload your chat messages or files to cloud LLM servers and do not train models on your data.</p>
+
+      <h2>2. Information We Collect</h2>
+      <ul>
+        <li><strong>Local Chats &amp; Settings:</strong> Stored strictly on your device inside <code>%APPDATA%\Astra AI</code> and <code>%APPDATA%\astra-ai</code>.</li>
+        <li><strong>Optional Account Login (Google OAuth via Supabase):</strong> When you sign in to track your Free quota or unlock Pro Lifetime, we receive your basic Google profile identifier, email address, display name, and avatar URL from Supabase Auth. Session tokens are encrypted locally using Windows DPAPI.</li>
+        <li><strong>Plan &amp; Token Usage Counts:</strong> Only numeric daily/lifetime token counters and plan status (<code>free</code> or <code>pro_lifetime</code>) are synced to Supabase to enforce plan limits and preserve Pro access across devices. Prompt text is never sent.</li>
+        <li><strong>Payment Metadata (Cashfree Payments):</strong> When you purchase Astra AI Pro Lifetime (₹89 one-time), checkout is handled directly by <strong>Cashfree Payments</strong>. We never see or store your card number, CVV, UPI PIN, or bank account credentials. We store only order/payment reference IDs, amount, currency, timestamp, and payment status to activate your license and support refunds.</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <ul>
+        <li><strong>Supabase:</strong> Authentication (Google OAuth 2.0 PKCE), profile/plan database, and payment verification edge functions.</li>
+        <li><strong>Cashfree Payments:</strong> RBI-licensed payment gateway processing UPI, card, netbanking, and international payments.</li>
+        <li><strong>Hugging Face / Public Model Repositories:</strong> Used only when you download open-source GGUF model weights to your device.</li>
+      </ul>
+
+      <h2>4. No Selling or Advertising</h2>
+      <p>Astra AI contains no third-party advertising SDKs, keystroke loggers, or behavioral tracking scripts. We never sell, rent, or trade your personal information.</p>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>You may clear local chats and models anytime inside Astra AI or by uninstalling the app and deleting <code>%APPDATA%\Astra AI</code> / <code>%APPDATA%\astra-ai</code>. To request deletion of your synced Google account profile record, email <a href="mailto:tanishqreddyk@gmail.com">tanishqreddyk@gmail.com</a> from your registered email address.</p>
+
+      <h2>6. Children's Privacy &amp; Content Safety</h2>
+      <p>Astra AI does not knowingly collect personal information from children under 13. Users can report safety issues in-app or by emailing <a href="mailto:tanishqreddyk@gmail.com">tanishqreddyk@gmail.com</a>.</p>
+
+      <h2>7. Contact</h2>
+      <p>For any privacy questions, contact <strong>Kolan Tanishq Reddy</strong> at <a href="mailto:tanishqreddyk@gmail.com">tanishqreddyk@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>&copy; 2026 Kolan Tanishq Reddy &bull; Astra AI</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
