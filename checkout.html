@@ -25,7 +25,7 @@
   <main class="container">
     <article class="doc-wrap" style="text-align:center; max-width:560px;">
       <h1 style="text-align:center;">Opening Secure Checkout&hellip;</h1>
-      <p id="status-msg">Connecting to <strong>Cashfree Payments</strong> for <strong id="price-label">Astra AI Pro Lifetime (₹89 one-time)</strong>.</p>
+      <p id="status-msg">Connecting to <strong>Cashfree Payments</strong> for <strong id="price-label">Astra AI Pro Lifetime (₹169 one-time)</strong>.</p>
       <div class="meta" style="text-align:left; margin-top:20px;">
         <p><strong>Order ID:</strong> <code id="order-id">Initializing...</code></p>
         <p><strong>Protected by:</strong> <span id="methods-label">Cashfree Payments (UPI, Cards, Netbanking)</span></p>
@@ -46,7 +46,7 @@
       const rawCurrency = (params.get("currency") || "INR").toUpperCase();
       const currency = rawCurrency === "USD" ? "USD" : "INR";
       const rawAmount = params.get("amount") || "";
-      const validAmount = /^\d+(\.\d{1,2})?$/.test(rawAmount) ? rawAmount : (currency === "USD" ? "1.99" : "89");
+      const validAmount = /^\d+(\.\d{1,2})?$/.test(rawAmount) ? rawAmount : (currency === "USD" ? "1.99" : "169");
       const displayAmount = currency === "USD"
         ? `$${Number(validAmount).toFixed(2)} USD one-time`
         : `₹${Number(validAmount) % 1 === 0 ? Number(validAmount).toFixed(0) : Number(validAmount).toFixed(2)} one-time`;
@@ -66,7 +66,7 @@
 
       if (!sid || !/^session_[A-Za-z0-9_-]+$/.test(sid)) {
         statusEl.textContent = "Invalid or missing checkout session.";
-        errEl.textContent = "Please close this tab and click 'Pay ₹89 (~$1)' inside Astra AI to start a new checkout.";
+        errEl.textContent = "Please close this tab and click 'Upgrade Pro Lifetime' inside Astra AI to start a new checkout.";
         return;
       }
 
