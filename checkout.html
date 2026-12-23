@@ -46,7 +46,7 @@
       const rawCurrency = (params.get("currency") || "INR").toUpperCase();
       const currency = rawCurrency === "USD" ? "USD" : "INR";
       const rawAmount = params.get("amount") || "";
-      const validAmount = /^\d+(\.\d{1,2})?$/.test(rawAmount) ? rawAmount : (currency === "USD" ? "1.00" : "89");
+      const validAmount = /^\d+(\.\d{1,2})?$/.test(rawAmount) ? rawAmount : (currency === "USD" ? "1.99" : "89");
       const displayAmount = currency === "USD"
         ? `$${Number(validAmount).toFixed(2)} USD one-time`
         : `₹${Number(validAmount) % 1 === 0 ? Number(validAmount).toFixed(0) : Number(validAmount).toFixed(2)} one-time`;
